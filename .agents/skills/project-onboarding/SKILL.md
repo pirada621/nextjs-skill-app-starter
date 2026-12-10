@@ -20,8 +20,7 @@ metadata:
 
 ## Setup Step
 
-ให้้ตรวจและรัน script นี้ก่อน `.agents/skills/project-boarding/scripts/check-onboarding.sh`
-ถ้ารัน script ไม่ได้ ให้ตรวจเอง​:
+ก่อนแนะนำขั้นตอน ให้ตรวจไฟล์เหล่านี้:
 - `package.json`
 - `.env.example`
 - `prisma/schema.json`
